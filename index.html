@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CodeNest Project — Digital Agency</title>
+  <meta name="description" content="Χτίζουμε γρήγορα, σύγχρονα websites που πουλάνε. Design, περιεχόμενο, SEO και υποστήριξη." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a href="./index.html" class="logo" aria-label="Αρχική">CodeNest<span>Project</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Άνοιγμα μενού" aria-expanded="false">☰</button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Κύρια πλοήγηση">
+        <a href="#content">Content</a>
+        <a href="#services">Services</a>
+        <a href="#clients">Clients</a>
+        <!-- προσοχή: σωστό path προς sections/contact.html -->
+        <a href="./sections/contact.html" class="btn btn-small nav-cta">Ζήτα Προσφορά</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Digital Company Website</p>
+          <h1>Χτίζουμε sites που πουλάνε.</h1>
+          <p class="hero-sub">
+            Επαγγελματικό περιεχόμενο, στοχευμένες υπηρεσίες και social proof από πελάτες.
+            Έτοιμο για να το δείχνεις σε υποψήφιους.
+          </p>
+          <div class="hero-actions">
+            <a href="./sections/contact.html" class="btn" aria-label="Μετάβαση στη φόρμα προσφοράς">Ξεκίνα τώρα</a>
+            <a href="#services" class="btn ghost">Δες υπηρεσίες</a>
+          </div>
+          <p class="hero-meta">Αποκρίνεται και σε κινητό.</p>
+        </div>
+
+        <aside class="hero-card" aria-label="Τι περιλαμβάνει">
+          <h2>Τι παίρνει ο πελάτης;</h2>
+          <ul>
+            <li>✔ Γρήγορο, σύγχρονο site</li>
+            <li>✔ Ενότητες για υπηρεσίες</li>
+            <li>✔ Πελάτες / testimonials</li>
+            <li>✔ Έτοιμη φόρμα επικοινωνίας</li>
+          </ul>
+          <p class="price-tag">Από <strong>€800</strong></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="content" class="section">
+      <div class="container">
+        <div class="section-head"><h2>About Us</h2></div>
+        <div class="content-grid">
+          <article class="content-card">
+            <h3>Ποιοι είμαστε</h3>
+            <p>Είμαστε δημιουργική ομάδα που σχεδιάζει websites για μικρές και μεσαίες επιχειρήσεις.</p>
+          </article>
+          <article class="content-card">
+            <h3>Τι κάνουμε διαφορετικά</h3>
+            <p>Συνδυάζουμε design, copywriting και SEO-ready δομή — site που πουλάει.</p>
+          </article>
+          <article class="content-card highlight">
+            <h3>Γιατί να μας επιλέξεις</h3>
+            <ul>
+              <li>Γρήγορη παράδοση</li><li>Mobile-first UI</li><li>Επεκτασιμότητα</li><li>Υποστήριξη</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p>Ό,τι χρειάζεται μια σύγχρονη επιχείρηση για να φαίνεται online.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card"><div class="icon">🖥️</div><h3>Web Design</h3><p>UI/UX, clean layout, responsive.</p><p class="service-meta">Από 450€</p></div>
+          <div class="service-card"><div class="icon">📝</div><h3>Content Creation</h3><p>Ελληνικά/Αγγλικά, concise copy.</p><p class="service-meta">Από €20/σελίδα</p></div>
+          <div class="service-card"><div class="icon">📈</div><h3>SEO & Performance</h3><p>Ταχύτητα & keywords.</p><p class="service-meta">Popular</p></div>
+          <div class="service-card"><div class="icon">🤝</div><h3>Support & Hosting</h3><p>Μικροαλλαγές, hosting, backups.</p><p class="service-meta">100€ Monthly</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="clients" class="section">
+      <div class="container">
+        <div class="section-head"><h2>Our Projects</h2><p>Μερικά από τα Project μας.</p></div>
+        <div class="clients-grid">
+          <div class="client-card"><span class="client-badge">2025</span><h3>CodeNest E-Shop</h3><p>Store με ασφαλείς πληρωμές.</p></div>
+          <div class="client-card"><span class="client-badge">2025</span><h3>CodeNest Portfolio</h3><p>Projects, About, Contact.</p></div>
+          <div class="client-card"><span class="client-badge">2025</span><h3>Soon</h3></div>
+          <div class="client-card"><span class="client-badge">2025</span><h3>Soon</h3></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>2025 © CodeNest Project. All rights reserved.</p>
+      <p>Made to sell websites</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

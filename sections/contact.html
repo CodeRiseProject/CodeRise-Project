@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ζήτα Προσφορά — CodeNest Project</title>
+  <meta name="description" content="Συμπλήρωσε τη φόρμα για να λάβεις προσφορά για τη νέα σου ιστοσελίδα." />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body class="contact-page">
+  <header class="topbar">
+    <div class="container nav">
+      <a href="../index.html" class="logo">CodeNest<span>Project</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="../index.html#content">Content</a>
+        <a href="../index.html#services">Services</a>
+        <a href="../index.html#clients">Clients</a>
+        <a href="./contact.html" class="btn btn-small nav-cta" aria-current="page">Ζήτα Προσφορά</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-panel-head">
+            <h2>Θέλεις κι εσύ τη δική σου ανανεωμένη ιστοσελίδα;</h2>
+            <p>Στείλε μας τα στοιχεία σου και θα την προσαρμόσουμε στο brand σου.</p>
+          </div>
+
+          <!-- Φόρμα FormSubmit -->
+          <form id="contactForm"
+                action="https://formsubmit.co/ajax/manosnour@gmail.com"
+                method="POST"
+                enctype="multipart/form-data"
+                class="contact-form">
+
+            <!-- honeypot για spam bots -->
+            <input type="text" name="_honey" style="display:none">
+
+            <!-- απενεργοποίηση captcha -->
+            <input type="hidden" name="_captcha" value="false">
+
+            <!-- θέμα στο email -->
+            <input type="hidden" name="_subject" value="Νέα Ζήτηση Προσφοράς από CodeNest Project">
+
+            <!-- αυτόματη απάντηση (προαιρετική) -->
+            <input type="hidden" name="_autoresponse" value="Ευχαριστούμε για το αίτημά σας! Θα επικοινωνήσουμε μαζί σας σύντομα.">
+
+            <div class="form-field">
+              <label for="name">Όνομα / Επωνυμία</label>
+              <input id="name" type="text" name="Όνομα" placeholder="Π.χ. Manos Papadopoulos" required />
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" type="email" name="Email" placeholder="name@domain.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="type">Τύπος ιστοσελίδας</label>
+              <select id="type" name="Τύπος Ιστοσελίδας" required>
+                <option value="" selected disabled>Επίλεξε τύπο</option>
+                <option value="E-Shop">E-Shop</option>
+                <option value="Στατική Ιστοσελίδα">Στατική Ιστοσελίδα</option>
+                <option value="Εταιρική Ιστοσελίδα">Εταιρική Ιστοσελίδα</option>
+                <option value="Portfolio">Portfolio</option>
+                <option value="Άλλο">Άλλο</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="budget">Budget (προαιρετικό)</label>
+              <input id="budget" type="text" name="Budget" placeholder="Π.χ. 1000" />
+            </div>
+
+<div class="form-field">
+  <label for="photos">Φωτογραφίες (έως 6, JPG/PNG/WebP)</label>
+  <input id="photos"
+         type="file"
+         name="attachment"   
+         accept="image/jpeg,image/png,image/webp"
+         multiple />
+  <small>Πρόσεξε το μέγεθος ανά αρχείο (≤5MB προτείνεται).</small>
+</div>
+
+            <button type="submit" class="btn">Στείλε</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>2025 © CodeNest Project. All rights reserved.</p>
+      <p>Made to sell websites</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
